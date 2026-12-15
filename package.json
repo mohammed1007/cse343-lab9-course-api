@@ -1,0 +1,7 @@
+{
+  "name": "cse343-course-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "dependencies": { "express": "^5.1.0", "mongoose": "^8.19.0" }
+}
